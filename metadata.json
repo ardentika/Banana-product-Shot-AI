@@ -1,0 +1,8 @@
+
+{
+  "name": "BananaShot AI",
+  "description": "Professional AI-powered product photography studio. Upload a product, set your scene, and generate studio-quality marketing images using Gemini's image generation capabilities.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
